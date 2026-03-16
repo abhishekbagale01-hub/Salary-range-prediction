@@ -1,0 +1,15 @@
+# Ignore trained models
+*.pkl
+*.joblib
+
+# Ignore cache files
+__pycache__/
+*.pyc
+
+# Ignore virtual environments
+env/
+venv/
+salary_env/
+
+# Ignore system files
+.DS_Store
